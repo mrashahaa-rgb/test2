@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Berufsberatung und Jobsuche</title>
+  <link rel="stylesheet" href="index.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<script type="importmap">
+{
+  "imports": {
+    "marked": "https://esm.sh/marked@^17.0.1",
+    "vite": "https://esm.sh/vite@^7.3.1",
+    "@google/genai": "https://esm.sh/@google/genai@^1.35.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+  <header>
+    <div class="header-container">
+      <h1 id="header-title">مستشارك المهني</h1>
+      <div class="header-right">
+        <div id="lang-switcher"></div>
+        <div id="header-actions"></div>
+      </div>
+    </div>
+  </header>
+  <main>
+    <div id="root"></div>
+  </main>
+  <footer>
+    <div class="footer-container">
+      <p id="footer-text">&copy; 2024 - تم التطوير لمساعدتك في العثور على طريقك.</p>
+    </div>
+  </footer>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

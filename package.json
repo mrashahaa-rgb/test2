@@ -1,0 +1,17 @@
+{
+  "name": "career-advisor",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "vite build"
+  },
+  "devDependencies": {
+    "typescript": "^5.2.2",
+    "vite": "^5.2.0"
+  },
+  "dependencies": {
+    "@google/genai": "^0.15.0",
+    "marked": "^15.0.8"
+  }
+}
